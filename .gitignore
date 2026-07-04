@@ -1,6 +1,6 @@
 build
 mx.scratch
-!.settings
+.settings
 .settings
 .vscode
 .agents
