@@ -33,10 +33,10 @@ static uint32_t selected_calibration_channel;
 app_interact_t app_interact = {
   .mode = APP_INTERACT_MODE_DISTANCE,
   .calibration = {
-    {.k_cm_per_raw = 1.0f, .b_cm = 0.0f},
-    {.k_cm_per_raw = 1.0f, .b_cm = 0.0f},
-    {.k_cm_per_raw = 1.0f, .b_cm = 0.0f},
-    {.k_cm_per_raw = 1.0f, .b_cm = 0.0f},
+    {.k_cm_per_raw = 0.107893854f, .b_cm = 3.12523208f},
+    {.k_cm_per_raw = 0.0972890709f, .b_cm = 3.99480249f},
+    {.k_cm_per_raw = 0.113970694f, .b_cm = 9.70155257f},
+    {.k_cm_per_raw = 0.107519427f, .b_cm = 9.28083194f},
   },
 };
 
